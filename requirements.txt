@@ -1,0 +1,10 @@
+# Core detection + LBPH recognition (detect_faces.py, collect_faces.py,
+# train_recognizer.py, recognize_faces.py)
+opencv-contrib-python>=4.8   # "contrib" build is required -- it includes cv2.face (LBPH)
+numpy>=1.23
+
+# Optional: deep embedding recognition (recognize_faces_deep.py), FaceNet-style
+# face_recognition>=1.3
+# (face_recognition depends on dlib; on Linux you may need:
+#   sudo apt-get install -y cmake build-essential
+#  before `pip install face_recognition` will succeed)
